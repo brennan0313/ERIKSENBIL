@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-labelledby="title desc">
   <title id="title">Eriksen Bil logo</title>
-  <desc id="desc">Stylized outline of a sports car above the words Eriksen Bil</desc>
-  <rect width="460" height="120" fill="#ffffff" />
-  <path d="M30 70c30-30 110-55 180-45 60 8 120 32 180 30 20-1 40-5 60-12" fill="none" stroke="#000000" stroke-width="8" stroke-linecap="round" />
-  <path d="M40 72c20-5 40-6 60-5" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
-  <path d="M320 70c18-2 36-1 60 5" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
-  <text x="230" y="105" font-family="'Helvetica Neue', Arial, sans-serif" font-size="40" text-anchor="middle" fill="#000000" font-weight="700">ERIKSEN BIL</text>
+  <desc id="desc">Monochrome line drawing of a car silhouette above the Eriksen Bil wordmark</desc>
+  <g fill="none" stroke="#000" stroke-linecap="round" stroke-width="6">
+    <path d="M26 70c34-32 120-56 190-48 56 5 108 24 156 22 22-1 44-6 66-16" />
+    <path d="M40 72c20-6 42-8 62-6" />
+    <path d="M270 68c22-1 44 1 64 8" />
+  </g>
+  <text x="180" y="108" font-family="'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-size="42" text-anchor="middle" fill="#000" font-weight="700" letter-spacing="0.16em">ERIKSEN BIL</text>
 </svg>

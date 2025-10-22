@@ -19,7 +19,6 @@
         <ul>
           <li><a href="#inventar">Til salgs</a></li>
           <li><a href="#selg">Selg bilen din</a></li>
-          <li><a href="#mal">Mal for innkjøp</a></li>
           <li><a href="#team">Møt teamet</a></li>
           <li><a class="cta" href="#kontakt">Kontakt</a></li>
         </ul>
@@ -32,8 +31,8 @@
       <div class="container hero-content">
         <div class="hero-text">
           <p class="eyebrow">Velkommen til Eriksen Bil</p>
-          <h1>Trygge bruktbiler – personlig oppfølging</h1>
-          <p>Vi hjelper deg å kjøpe, selge eller bytte bil med en sømløs prosess og topp kundeservice.</p>
+          <h1>Din partner for premium bruktbil</h1>
+          <p>Vi håndplukker moderne bruktbiler, klargjør dem på eget verksted og følger deg tett gjennom hele prosessen.</p>
           <div class="hero-actions">
             <a class="btn" href="#inventar">Utforsk biler</a>
             <a class="btn ghost" href="#selg">Selg bilen din</a>
@@ -49,6 +48,23 @@
             <span class="label">kundetilfredshet</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="quick-facts" aria-label="Hurtiginfo">
+      <div class="container facts-grid">
+        <article>
+          <h3>Åpningstider</h3>
+          <p>Man–Fre 09–17<br>Lørdag 10–15</p>
+        </article>
+        <article>
+          <h3>Ring oss</h3>
+          <p><a href="tel:+4712345678">+47 12 34 56 78</a><br>post@eriksenbil.no</p>
+        </article>
+        <article>
+          <h3>Besøk oss</h3>
+          <p>Strømsveien 42<br>0191 Oslo</p>
+        </article>
       </div>
     </section>
 
@@ -106,30 +122,41 @@
       <div class="container grid">
         <div class="card">
           <h2>Legg ut en bil (ansatte)</h2>
-          <p>Skjema for eiere og ansatte til å publisere en ny annonse på nettsiden. Oppføringer som sendes inn legges til i listen ovenfor.</p>
-          <form id="listingForm" class="form">
+          <p>Skjema for eiere og ansatte til å publisere en ny annonse. Oppføringer som sendes inn legges til i listen ovenfor.</p>
+          <form id="listingForm" class="form" enctype="multipart/form-data">
             <div class="form-group">
               <label for="carTitle">Tittel / Modell*</label>
               <input type="text" id="carTitle" name="carTitle" required>
             </div>
             <div class="form-row">
               <div class="form-group">
-                <label for="price">Pris*</label>
-                <input type="text" id="price" name="price" required>
+                <label for="regNumber">Registreringsnummer*</label>
+                <input type="text" id="regNumber" name="regNumber" required>
               </div>
               <div class="form-group">
-                <label for="mileage">Kilometerstand*</label>
-                <input type="text" id="mileage" name="mileage" required>
+                <label for="price">Pris*</label>
+                <input type="text" id="price" name="price" required>
               </div>
             </div>
             <div class="form-row">
               <div class="form-group">
+                <label for="mileage">Kilometerstand*</label>
+                <input type="text" id="mileage" name="mileage" required>
+              </div>
+              <div class="form-group">
                 <label for="drivetrain">Drivlinje / Gir*</label>
                 <input type="text" id="drivetrain" name="drivetrain" required>
               </div>
+            </div>
+            <div class="form-row">
               <div class="form-group">
                 <label for="fuel">Motor / Energi</label>
                 <input type="text" id="fuel" name="fuel">
+              </div>
+              <div class="form-group">
+                <label for="gallery">Bilder*</label>
+                <input type="file" id="gallery" name="gallery" accept="image/*" multiple required>
+                <p class="input-hint">Første bilde vises som hovedbilde i annonsen.</p>
               </div>
             </div>
             <div class="form-group">
@@ -140,36 +167,28 @@
             <p class="form-note">Annonsen publiseres direkte i listen ovenfor og sendes videre til CRM-systemet deres.</p>
           </form>
         </div>
-        <div class="card" id="mal">
-          <h2>Mal for innkjøp (kunder)</h2>
-          <p>Skal du selge bilen din til Eriksen Bil? Fyll ut malen under så har vi alt vi trenger for en rask verdivurdering.</p>
-          <ol class="template-list">
-            <li>Registreringsnummer og kilometerstand.</li>
-            <li>Servicehistorikk, EU-kontroll og eventuelle reparasjoner.</li>
-            <li>Utstyrspakker, sommer-/vinterhjul og ekstrautstyr.</li>
-            <li>Beskrivelse av kosmetiske merker, skader eller mangler.</li>
-            <li>Ønsket pris eller budsjett for innbytte.</li>
-          </ol>
-          <p>Last opp informasjonen i skjemaet nedenfor, eller send alt samlet på e-post til <a href="mailto:innkjop@eriksenbil.no">innkjop@eriksenbil.no</a>.</p>
-          <form id="tradeInForm" class="form">
+        <div class="card">
+          <h2>Selg bilen din til oss</h2>
+          <p>Vil du ha tilbud på bilen din? Fyll ut skjemaet, så tar en rådgiver kontakt for verdivurdering og innbytte.</p>
+          <form id="leadForm" class="form">
             <div class="form-group">
-              <label for="customerName">Navn*</label>
-              <input type="text" id="customerName" name="customerName" required>
+              <label for="leadName">Navn*</label>
+              <input type="text" id="leadName" name="leadName" required>
             </div>
             <div class="form-group">
-              <label for="customerEmail">E-post*</label>
-              <input type="email" id="customerEmail" name="customerEmail" required>
+              <label for="leadEmail">E-post*</label>
+              <input type="email" id="leadEmail" name="leadEmail" required>
             </div>
             <div class="form-group">
-              <label for="carInfo">Informasjon om bilen*</label>
-              <textarea id="carInfo" name="carInfo" rows="5" placeholder="Fyll ut punktene fra listen ovenfor" required></textarea>
+              <label for="leadPhone">Telefon</label>
+              <input type="tel" id="leadPhone" name="leadPhone">
             </div>
             <div class="form-group">
-              <label for="files">Last opp bilder eller dokumenter</label>
-              <input type="file" id="files" name="files" multiple>
+              <label for="leadMessage">Kort beskrivelse av bilen*</label>
+              <textarea id="leadMessage" name="leadMessage" rows="4" placeholder="Registreringsnummer, kilometerstand, utstyr…" required></textarea>
             </div>
-            <button type="submit" class="btn full">Send inn</button>
-            <p class="form-note">En rådgiver kontakter deg innen én arbeidsdag.</p>
+            <button type="submit" class="btn full">Send forespørsel</button>
+            <p class="form-note">Vi svarer innen én arbeidsdag.</p>
           </form>
         </div>
       </div>
