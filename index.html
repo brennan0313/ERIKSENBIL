@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eriksen Bil | Bruktbilforhandler</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="#top">
+        <img src="assets/logo.svg" alt="Eriksen Bil logo">
+      </a>
+      <nav class="main-nav" aria-label="Hovedmeny">
+        <ul>
+          <li><a href="#inventar">Til salgs</a></li>
+          <li><a href="#selg">Selg bilen din</a></li>
+          <li><a href="#team">Møt teamet</a></li>
+          <li><a class="cta" href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Velkommen til Eriksen Bil</p>
+          <h1>Din partner for premium bruktbil</h1>
+          <p>Vi håndplukker moderne bruktbiler, klargjør dem på eget verksted og følger deg tett gjennom hele prosessen.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#inventar">Utforsk biler</a>
+            <a class="btn ghost" href="#selg">Selg bilen din</a>
+          </div>
+        </div>
+        <div class="hero-highlight" aria-hidden="true">
+          <div class="highlight-card">
+            <span class="number">+150</span>
+            <span class="label">biler solgt i 2023</span>
+          </div>
+          <div class="highlight-card">
+            <span class="number">4.9/5</span>
+            <span class="label">kundetilfredshet</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-facts" aria-label="Hurtiginfo">
+      <div class="container facts-grid">
+        <article>
+          <h3>Åpningstider</h3>
+          <p>Man–Fre 09–17<br>Lørdag 10–15</p>
+        </article>
+        <article>
+          <h3>Ring oss</h3>
+          <p><a href="tel:+4712345678">+47 12 34 56 78</a><br>post@eriksenbil.no</p>
+        </article>
+        <article>
+          <h3>Besøk oss</h3>
+          <p>Strømsveien 42<br>0191 Oslo</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="inventory" id="inventar">
+      <div class="container">
+        <div class="section-header">
+          <h2>Utvalgte biler til salgs</h2>
+          <p>Friske bruktbiler kontrollert av vårt eget verksted. Nye biler publiseres fortløpende av vårt salgsteam.</p>
+        </div>
+        <div class="inventory-grid" id="inventoryGrid" aria-live="polite">
+          <article class="car-card">
+            <div class="car-image placeholder" aria-hidden="true"></div>
+            <div class="car-content">
+              <h3>2021 Audi Q5 S-Line</h3>
+              <p class="price">Kr 569 000,-</p>
+              <ul class="car-details">
+                <li>64 000 km</li>
+                <li>Quattro | Automat</li>
+                <li>Plug-in hybrid</li>
+              </ul>
+              <a class="link" href="#kontakt">Kontakt selger</a>
+            </div>
+          </article>
+          <article class="car-card">
+            <div class="car-image placeholder" aria-hidden="true"></div>
+            <div class="car-content">
+              <h3>2019 Volvo XC60 Inscription</h3>
+              <p class="price">Kr 429 000,-</p>
+              <ul class="car-details">
+                <li>88 500 km</li>
+                <li>AWD | Automat</li>
+                <li>T8 Twin Engine</li>
+              </ul>
+              <a class="link" href="#kontakt">Kontakt selger</a>
+            </div>
+          </article>
+          <article class="car-card">
+            <div class="car-image placeholder" aria-hidden="true"></div>
+            <div class="car-content">
+              <h3>2020 Tesla Model 3 Long Range</h3>
+              <p class="price">Kr 379 000,-</p>
+              <ul class="car-details">
+                <li>52 300 km</li>
+                <li>4x4 | Automat</li>
+                <li>Lang rekkevidde</li>
+              </ul>
+              <a class="link" href="#kontakt">Kontakt selger</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="listing-tools" id="selg">
+      <div class="container grid">
+        <div class="card">
+          <h2>Legg ut en bil (ansatte)</h2>
+          <p>Skjema for eiere og ansatte til å publisere en ny annonse. Oppføringer som sendes inn legges til i listen ovenfor.</p>
+          <form id="listingForm" class="form" enctype="multipart/form-data">
+            <div class="form-group">
+              <label for="carTitle">Tittel / Modell*</label>
+              <input type="text" id="carTitle" name="carTitle" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="regNumber">Registreringsnummer*</label>
+                <input type="text" id="regNumber" name="regNumber" required>
+              </div>
+              <div class="form-group">
+                <label for="price">Pris*</label>
+                <input type="text" id="price" name="price" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="mileage">Kilometerstand*</label>
+                <input type="text" id="mileage" name="mileage" required>
+              </div>
+              <div class="form-group">
+                <label for="drivetrain">Drivlinje / Gir*</label>
+                <input type="text" id="drivetrain" name="drivetrain" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fuel">Motor / Energi</label>
+                <input type="text" id="fuel" name="fuel">
+              </div>
+              <div class="form-group">
+                <label for="gallery">Bilder*</label>
+                <input type="file" id="gallery" name="gallery" accept="image/*" multiple required>
+                <p class="input-hint">Første bilde vises som hovedbilde i annonsen.</p>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="notes">Tilleggsinformasjon</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Servicehistorikk, garanti, utstyr osv."></textarea>
+            </div>
+            <button type="submit" class="btn full">Publiser bil</button>
+            <p class="form-note">Annonsen publiseres direkte i listen ovenfor og sendes videre til CRM-systemet deres.</p>
+          </form>
+        </div>
+        <div class="card">
+          <h2>Selg bilen din til oss</h2>
+          <p>Vil du ha tilbud på bilen din? Fyll ut skjemaet, så tar en rådgiver kontakt for verdivurdering og innbytte.</p>
+          <form id="leadForm" class="form">
+            <div class="form-group">
+              <label for="leadName">Navn*</label>
+              <input type="text" id="leadName" name="leadName" required>
+            </div>
+            <div class="form-group">
+              <label for="leadEmail">E-post*</label>
+              <input type="email" id="leadEmail" name="leadEmail" required>
+            </div>
+            <div class="form-group">
+              <label for="leadPhone">Telefon</label>
+              <input type="tel" id="leadPhone" name="leadPhone">
+            </div>
+            <div class="form-group">
+              <label for="leadMessage">Kort beskrivelse av bilen*</label>
+              <textarea id="leadMessage" name="leadMessage" rows="4" placeholder="Registreringsnummer, kilometerstand, utstyr…" required></textarea>
+            </div>
+            <button type="submit" class="btn full">Send forespørsel</button>
+            <p class="form-note">Vi svarer innen én arbeidsdag.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="value-props">
+      <div class="container value-grid">
+        <article>
+          <h3>Kvalitetssikret verksted</h3>
+          <p>Alle biler leveres med tilstandsrapport, garantert kilometerstand og mulighet for utvidet garanti.</p>
+        </article>
+        <article>
+          <h3>Fleksibel finansiering</h3>
+          <p>Samarbeid med ledende banker gjør at vi kan tilby gunstige låne- og leasingløsninger.</p>
+        </article>
+        <article>
+          <h3>Trygg handel</h3>
+          <p>Vi bistår med registrering, forsikring og mellomoppgjør – alt for en trygg handel mellom partene.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2>Kundetilbakemeldinger</h2>
+          <p>Noen ord fra kunder som har kjøpt og solgt bil hos oss.</p>
+        </div>
+        <div class="testimonial-grid">
+          <figure>
+            <blockquote>«Smidig prosess og flott oppfølging. Vi fikk innbyttepris på dagen og ny bil levert uka etter.»</blockquote>
+            <figcaption>– Sofie, Oslo</figcaption>
+          </figure>
+          <figure>
+            <blockquote>«Profesjonelle fra start til slutt. Anbefales for alle som ønsker en trygg bruktbilhandel.»</blockquote>
+            <figcaption>– Jonas, Bærum</figcaption>
+          </figure>
+          <figure>
+            <blockquote>«Teamet hjalp oss med finansiering og garanti. Alt gikk på skinner, kommer gjerne tilbake!»</blockquote>
+            <figcaption>– Maria, Drammen</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="team" id="team">
+      <div class="container">
+        <div class="section-header">
+          <h2>Møt teamet</h2>
+          <p>Vårt salgsteam er klare for å hjelpe deg med riktig bil og riktig avtale.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="avatar" aria-hidden="true">AE</div>
+            <div>
+              <h3>Anders Eriksen</h3>
+              <p class="role">Daglig leder</p>
+              <a href="mailto:anders@eriksenbil.no" class="link">anders@eriksenbil.no</a>
+            </div>
+          </article>
+          <article class="team-card">
+            <div class="avatar" aria-hidden="true">MH</div>
+            <div>
+              <h3>Marte Hansen</h3>
+              <p class="role">Salgskonsulent</p>
+              <a href="mailto:marte@eriksenbil.no" class="link">marte@eriksenbil.no</a>
+            </div>
+          </article>
+          <article class="team-card">
+            <div class="avatar" aria-hidden="true">OL</div>
+            <div>
+              <h3>Ola Larsen</h3>
+              <p class="role">Innkjøpsansvarlig</p>
+              <a href="mailto:ola@eriksenbil.no" class="link">ola@eriksenbil.no</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="kontakt">
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/logo.svg" alt="Eriksen Bil" class="footer-logo">
+        <p>Eriksen Bil AS<br>Strømsveien 42, 0191 Oslo<br>Org.nr. 921 345 678</p>
+      </div>
+      <div>
+        <h3>Åpningstider</h3>
+        <p>Man–Fre: 09–17<br>Lørdag: 10–15<br>Søndag: Etter avtale</p>
+      </div>
+      <div>
+        <h3>Kontakt oss</h3>
+        <p>Tlf: <a href="tel:+4712345678">+47 12 34 56 78</a><br>E-post: <a href="mailto:post@eriksenbil.no">post@eriksenbil.no</a></p>
+        <p>Følg oss på <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a> og <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></p>
+      </div>
+    </div>
+    <p class="container copyright">© <span id="year"></span> Eriksen Bil. Alle rettigheter forbeholdt.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
